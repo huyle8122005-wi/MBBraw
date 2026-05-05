@@ -1,0 +1,118 @@
+{
+  "overview": "MBB là ngân hàng thương mại cổ phần đứng thứ 5 Việt Nam. Tiên phong ngân hàng số với hơn 35 triệu người dùng. Được kỳ vọng bứt phá nhờ lợi thế chuyển giao OceanBank.",
+  "competitive_advantages": [
+    {
+      "title": "CASA dẫn đầu (40%)",
+      "cause": "Huy động nguồn tiền rẻ từ 35 triệu khách hàng số",
+      "effect": "Chi phí vốn (COF) thấp nhất hệ thống",
+      "impact": "Bảo vệ NIM, gia tăng lợi nhuận dài hạn",
+      "details": {
+        "explanation": "CASA (Current Account Savings Account) là tỷ lệ tiền gửi không kỳ hạn. Nhờ có ứng dụng MBBank thu hút lượng lớn khách hàng cá nhân và doanh nghiệp giao dịch thường xuyên, MBB duy trì được nguồn tiền này ở mức gần 40%.",
+        "importance": "Nguồn vốn giá rẻ này giúp MBB có lợi thế tuyệt đối trong việc cho vay với lãi suất cạnh tranh mà vẫn duy trì được biên lợi nhuận (NIM) tốt.",
+        "risk": "Nếu lãi suất tiết kiệm trên thị trường tăng quá mạnh, khách hàng có xu hướng chuyển từ không kỳ hạn sang có kỳ hạn, làm sụt giảm CASA."
+      }
+    },
+    {
+      "title": "Room tín dụng 30-35%",
+      "cause": "Nhận chuyển giao bắt buộc OceanBank",
+      "effect": "Hạn mức cho vay cao gấp đôi trung bình ngành",
+      "impact": "Động lực cốt lõi kéo tăng trưởng doanh thu",
+      "details": {
+        "explanation": "Để hỗ trợ hệ thống ngân hàng, MBB đã đồng ý nhận chuyển giao bắt buộc một ngân hàng yếu kém (MBV/OceanBank). Đổi lại, Ngân hàng Nhà nước cấp cho MBB một hạn mức tăng trưởng tín dụng khổng lồ.",
+        "importance": "Tín dụng là nguồn sống chính của ngân hàng. Việc được tăng trưởng 30-35% mỗi năm (trong khi ngành chỉ 14-15%) giúp lợi nhuận của MBB tăng theo cấp số nhân trong 3-5 năm tới.",
+        "risk": "Tăng trưởng tín dụng nóng có thể tiềm ẩn nợ xấu nếu công tác thẩm định không theo kịp tốc độ giải ngân."
+      }
+    },
+    {
+      "title": "Hệ sinh thái Viettel",
+      "cause": "Có cổ đông chiến lược Viettel (70 triệu thuê bao)",
+      "effect": "Thu hút khách hàng mới với chi phí gần như bằng 0",
+      "impact": "Tạo rào cản cạnh tranh cực lớn",
+      "details": {
+        "explanation": "Viettel là cổ đông lớn nhất và là đối tác chiến lược. Sự hợp lực này cho phép MBB tiếp cận tệp dữ liệu khách hàng khổng lồ từ mạng viễn thông Viettel.",
+        "importance": "Giảm thiểu tối đa chi phí thu hút khách hàng (CAC - Customer Acquisition Cost). Chỉ với vài chiến dịch liên kết, MBB có thể kéo hàng triệu user mới mở tài khoản mỗi năm.",
+        "risk": "Sự phụ thuộc một phần vào các chiến lược hợp tác chéo, tuy nhiên rủi ro này là rất thấp do tính gắn kết chặt chẽ."
+      }
+    }
+  ],
+  "business_model": {
+    "revenue": "Chủ lực từ cho vay (77%), phí dịch vụ và bảo hiểm.",
+    "casa_nim": "CASA 40% giúp duy trì NIM ở mức rất tốt (3.9% - 4.1%).",
+    "digital_bank": "Kênh số hóa giảm chi phí vận hành (CIR) xuống dưới 30%.",
+    "ecosystem": "Mạng lưới hoàn chỉnh: MBS (Chứng khoán), MIC (Bảo hiểm), MCredit (Cho vay tiêu dùng)."
+  },
+  "financials": {
+    "roe": "21.2% (Top 2)",
+    "roa": "2.0% (Rất cao)",
+    "nim": "4.1% (Tốt)",
+    "casa": "40% (Top 1)",
+    "npl": "1.3% (An toàn)"
+  },
+  "growth_drivers": [
+    "Chi phí dự phòng nợ xấu qua đỉnh, chuẩn bị hoàn nhập.",
+    "Cú hích vĩ mô nới room ngoại lên 49%.",
+    "Tín dụng tăng tốc theo đà phục hồi kinh tế."
+  ],
+  "risks": [
+    "Dư nợ lớn tại BĐS (Novaland) có thể buộc trích lập nếu tắc pháp lý.",
+    "Lãi suất huy động tăng gây sức ép nhẹ lên NIM.",
+    "Rủi ro thị trường trái phiếu doanh nghiệp."
+  ],
+  "scoring": {
+    "score": 85,
+    "rating": "Strong Buy",
+    "breakdown": {
+      "growth": 23,
+      "profitability": 25,
+      "risk": 15,
+      "valuation": 22
+    },
+    "summary": "Định giá rẻ (P/B 1.1x) kết hợp tăng trưởng 35%/năm tạo ra cơ hội đầu tư vô cùng hấp dẫn với biên an toàn lớn."
+  },
+  "insights": [
+    {
+      "title": "Định giá P/B quá rẻ (1.1x)",
+      "content": "Một ngân hàng có ROE >20% bị định giá ngang các ngân hàng tầm trung. Tâm lý thị trường đang bi quan thái quá về trái phiếu.",
+      "impact": "positive",
+      "confidence": "high",
+      "details": {
+        "explanation": "Chỉ số P/B (Price-to-Book) ở mức 1.1x có nghĩa là giá cổ phiếu hiện tại chỉ nhỉnh hơn giá trị sổ sách một chút. Đối với ngân hàng sinh lời 20% mỗi năm (ROE), mức P/B hợp lý thường phải trên 1.5x.",
+        "importance": "Điều này mang lại một 'Biên an toàn' (Margin of Safety) cực lớn cho nhà đầu tư mua vào ở mức giá hiện tại.",
+        "risk": "Rủi ro là thời gian chờ đợi dòng tiền thị trường nhận ra giá trị thực có thể kéo dài nếu không có tin tức vĩ mô hỗ trợ."
+      }
+    },
+    {
+      "title": "Áp lực dự phòng giảm",
+      "content": "Nợ nhóm 2 giảm mạnh, nợ xấu được kiểm soát. Lợi nhuận sẽ bung mạnh khi chi phí trích lập hạ nhiệt.",
+      "impact": "positive",
+      "confidence": "high",
+      "details": {
+        "explanation": "Trong những năm trước, MBB phải trích một phần lớn lợi nhuận để dự phòng nợ xấu. Hiện tại, nợ cần chú ý (nhóm 2) đã giảm về 0.9%, cho thấy nguy cơ phát sinh nợ xấu mới không còn cao.",
+        "importance": "Khi không phải trích lập dự phòng thêm, toàn bộ thu nhập tạo ra sẽ chạy thẳng vào lợi nhuận ròng, tạo ra sự bứt phá mạnh mẽ cho EPS (lợi nhuận trên mỗi cổ phiếu).",
+        "risk": "Nếu thị trường BĐS tiếp tục trầm lắng, nợ xấu cũ có thể khó xử lý tài sản đảm bảo."
+      }
+    },
+    {
+      "title": "Room ngoại 49%",
+      "content": "Nghị định 69 mở đường cho khối ngoại. Khi MBB hở room, cổ phiếu sẽ chứng kiến dòng tiền tái định giá (re-rating) ồ ạt.",
+      "impact": "positive",
+      "confidence": "high",
+      "details": {
+        "explanation": "Trước đây ngân hàng nội chỉ được sở hữu tối đa 30% vốn ngoại. Nghị định mới cho phép các ngân hàng nhận chuyển giao bắt buộc (như MBB) được nới room lên 49%.",
+        "importance": "Các quỹ ngoại luôn 'đói' cổ phiếu ngân hàng tốt. Việc nới room giúp thu hút hàng tỷ USD dòng vốn mới, trực tiếp đẩy giá cổ phiếu tăng vọt (re-rating).",
+        "risk": "Tiến độ thực hiện phụ thuộc vào các thủ tục phê duyệt của Ngân hàng Nhà nước và Chính phủ."
+      }
+    },
+    {
+      "title": "Rủi ro tín dụng BĐS",
+      "content": "Hàng chục nghìn tỷ cho vay các siêu dự án chưa rõ pháp lý là \"quả bom nổ chậm\" cần bám sát.",
+      "impact": "negative",
+      "confidence": "medium",
+      "details": {
+        "explanation": "MBB là một trong những chủ nợ lớn nhất của Novaland và Trung Nam Group. Dù các khoản này hiện vẫn ở nhóm nợ đủ tiêu chuẩn, nhưng rủi ro thanh khoản của các doanh nghiệp này vẫn hiện hữu.",
+        "importance": "Đây là rào cản lớn nhất ngăn dòng tiền lớn (các quỹ đầu tư) mua mạnh MBB trong thời gian qua.",
+        "risk": "Nếu dự án bị vướng pháp lý kéo dài, MBB buộc phải chuyển nhóm nợ và trích lập dự phòng hàng ngàn tỷ đồng, làm bốc hơi phần lớn lợi nhuận."
+      }
+    }
+  ]
+}
